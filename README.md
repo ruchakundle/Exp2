@@ -1,7 +1,7 @@
 # C-Programs-Library
 
-### Author: Baby  
-### Roll Number: 123456  (Replace this with your real roll number)
+### Author: Rucha 
+### Roll Number: 2203083
 
 ---
 
